@@ -20,56 +20,56 @@
     {
       "key": "accounts_limit_cents",
       "value": 30000,
-      "source": "conversations/larkspur-order-1.jsonl:78",
+      "source": "conversations/larkspur-order-1.jsonl:103",
       "persona": "aoife",
       "decision": "refunds at or above this need approval before money moves"
     },
     {
       "key": "accounts_channel",
       "value": "accounts",
-      "source": "conversations/larkspur-order-1.jsonl:78",
+      "source": "conversations/larkspur-order-1.jsonl:103",
       "persona": "aoife",
       "decision": "where approvals for large refunds are requested"
     },
     {
       "key": "office_prefix",
       "value": "office-",
-      "source": "conversations/larkspur-order-1.jsonl:77",
+      "source": "conversations/larkspur-order-1.jsonl:104",
       "persona": "tomas",
       "decision": "customers whose refunds and changes need Tomas first"
     },
     {
       "key": "office_channel",
       "value": "office-orders",
-      "source": "conversations/larkspur-order-1.jsonl:77",
+      "source": "conversations/larkspur-order-1.jsonl:104",
       "persona": "tomas",
       "decision": "where office approvals are requested"
     },
     {
       "key": "cutoffs",
       "value": "Tue box closes Sun 18:00, Thu box Tue 18:00, Sat box Thu 18:00 (Irish time)",
-      "source": "conversations/larkspur-order-1.jsonl:75",
+      "source": "conversations/larkspur-order-1.jsonl:101",
       "persona": "declan",
       "decision": "a change after the cutoff applies to the following week; the policy page's 48 hours is out of date"
     },
     {
       "key": "spoiled_needs_photo",
       "value": true,
-      "source": "conversations/larkspur-order-1.jsonl:82",
+      "source": "conversations/larkspur-order-1.jsonl:107",
       "persona": "aoife",
       "decision": "spoiled items get store credit, and only with a photo"
     },
     {
       "key": "never_swap_into_allergen",
       "value": true,
-      "source": "conversations/larkspur-order-1.jsonl:87",
+      "source": "conversations/larkspur-order-1.jsonl:114",
       "persona": "declan",
       "decision": "refuse the swap and tell the customer"
     },
     {
       "key": "merge_duplicates",
       "value": true,
-      "source": "conversations/larkspur-order-1.jsonl:80",
+      "source": "conversations/larkspur-order-1.jsonl:106",
       "persona": "roisin",
       "decision": "act once"
     }
